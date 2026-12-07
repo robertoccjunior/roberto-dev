@@ -658,6 +658,111 @@
               </div>
             </div>
           </article>
+
+          <!-- Projeto 04: Álbum Interativo de Casamento (Cloudflare R2 + Serverless) -->
+          <article class="project-box reversed" data-category="cloud">
+            <div class="proj-text-area">
+              <div class="proj-meta-header">
+                <span class="proj-number">04</span>
+                <span class="proj-category-label">Serverless, Cloud Storage &amp; Mobile-First</span>
+              </div>
+              <h3 class="proj-title">Álbum Interativo de Casamento — Galeria em Nuvem via QR Code</h3>
+              <p class="proj-desc">
+                Aplicação web Mobile-First em produção onde convidados acessam por <strong>QR Code</strong>, fotografam ou escolhem da galeria (com otimização no navegador) e enviam direto para um bucket <strong>Cloudflare R2</strong> via <strong>Pages Functions (Serverless)</strong>.
+              </p>
+              <ul class="proj-bullet-list">
+                <li>API serverless própria (<code>/api/upload</code>, <code>/api/gallery</code> e <code>/api/admin</code> protegido por token) com cache otimizado e custo zero de egresso.</li>
+                <li>Álbum público pós-evento com <strong>Lightbox</strong> em tela cheia (swipe, setas e download) e legenda personalizada de cada convidado.</li>
+                <li>Scripts automatizados em <strong>Node.js</strong> para geração de QR Codes de mesa e download em lote das fotos em alta resolução; código em <strong>repositório privado</strong>.</li>
+              </ul>
+              <div class="proj-tags-list">
+                <span class="p-tag featured">Cloudflare Pages</span>
+                <span class="p-tag featured">Cloudflare R2</span>
+                <span class="p-tag featured">Serverless API</span>
+                <span class="p-tag">Mobile-First</span>
+                <span class="p-tag">Node.js</span>
+                <span class="p-tag">Repositório Privado</span>
+              </div>
+              <div>
+                <a href="https://casamento-roberto-amanda.pages.dev" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <span>Acessar Álbum ao Vivo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="proj-visual-area" aria-hidden="true">
+              <div class="pva-header">
+                <span>fotoscasamento / cloudflare-edge</span>
+                <span style="color: var(--neon-emerald);">● Online em Produção</span>
+              </div>
+              <div class="pva-body">
+                <pre><code><span style="color: #64748b;"># Arquitetura Serverless — Álbum de Fotos</span>
+<span style="color: #c084fc;">edge:</span>     Cloudflare Pages + Functions
+<span style="color: #c084fc;">storage:</span>  Cloudflare R2 (Object Storage)
+<span style="color: #c084fc;">routes:</span>   /api/upload · /api/gallery · /api/admin
+<span style="color: #c084fc;">ux:</span>       Mobile-First + QR Code + Lightbox
+<span style="color: #c084fc;">repo:</span>     Privado (GitHub)
+<span style="color: #38bdf8;">live:</span>     casamento-roberto-amanda.pages.dev</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 05: Cafeina Rádio Show -->
+          <article class="project-box" data-category="web">
+            <div class="proj-text-area">
+              <div class="proj-meta-header">
+                <span class="proj-number">05</span>
+                <span class="proj-category-label">Web Rádio Ao Vivo &amp; Direção Editorial</span>
+              </div>
+              <h3 class="proj-title">Cafeina Rádio Show — Plataforma de Web Rádio Rock 24h</h3>
+              <p class="proj-desc">
+                Site profissional de web rádio desenvolvido pela <strong>WebP3</strong> com identidade editorial streetwear/rock de alto contraste, player oficial ao vivo 24h, visualizador de espectro em <strong>HTML5 Canvas</strong> e linha direta de pedidos musicais no WhatsApp do estúdio.
+              </p>
+              <ul class="proj-bullet-list">
+                <li>Transmissão contínua ao vivo com player integrado e visualização animada de frequências (<code>BARS</code>, <code>WAVE</code> e <code>SPLIT</code>) a 60 FPS.</li>
+                <li>Formulário interativo de pedidos de música e recados com envio estruturado direto para o <strong>WhatsApp</strong> do estúdio + grade de programação 24h.</li>
+                <li>Arquitetura leve em HTML5/CSS3/JS Vanilla (Mobile-First) com <strong>repositório privado</strong> dedicado ao cliente.</li>
+              </ul>
+              <div class="proj-tags-list">
+                <span class="p-tag featured">HTML5 Canvas</span>
+                <span class="p-tag featured">Streaming Ao Vivo</span>
+                <span class="p-tag featured">Mobile-First</span>
+                <span class="p-tag">Integração WhatsApp</span>
+                <span class="p-tag">WebP3</span>
+                <span class="p-tag">Repositório Privado</span>
+              </div>
+              <div>
+                <a href="https://instagram.com/cafeina_radioshow" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  <span>Ver @cafeina_radioshow</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div class="proj-visual-area" aria-hidden="true">
+              <div class="pva-header">
+                <span>cafeina-radio-show / live-studio</span>
+                <span style="color: #ff5a00;">● No Ar 24/7</span>
+              </div>
+              <div class="pva-body">
+                <pre><code><span style="color: #64748b;"># Web Rádio Profissional — Cafeina Show</span>
+<span style="color: #c084fc;">design:</span>   Streetwear / Workwear Rock Editorial
+<span style="color: #c084fc;">audio:</span>    Live Streaming 24h + HTML5 Canvas
+<span style="color: #c084fc;">studio:</span>   Pedidos de Música via WhatsApp
+<span style="color: #c084fc;">repo:</span>     Privado (Cliente / WebP3)
+<span style="color: #38bdf8;">brand:</span>    Desenvolvido por webp3.com.br</code></pre>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
